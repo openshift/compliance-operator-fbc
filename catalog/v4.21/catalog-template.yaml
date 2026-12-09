@@ -113,7 +113,7 @@ entries:
   schema: olm.bundle
 - image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:9ea8337449c37cb2a948043a09f54305be3b9cea9704e144d91ee08a201d70b8
   schema: olm.bundle
-- image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:e00caf9cc79d11a5c710dd685b48377d39f6c5b795e2dd096fbdb60d7ec2d9cc
+- image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:e56f853a6a27bbff575f61957262d116e3225776e5300cb3a328227894760d51
   schema: olm.bundle
 schema: olm.template.basic
 

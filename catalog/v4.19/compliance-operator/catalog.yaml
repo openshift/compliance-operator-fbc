@@ -6643,7 +6643,7 @@ relatedImages:
     name: operator
 schema: olm.bundle
 ---
-image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:e00caf9cc79d11a5c710dd685b48377d39f6c5b795e2dd096fbdb60d7ec2d9cc
+image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:e56f853a6a27bbff575f61957262d116e3225776e5300cb3a328227894760d51
 name: compliance-operator.v1.10.2
 package: compliance-operator
 properties:
@@ -6750,7 +6750,7 @@ properties:
                 "scans": [
                   {
                     "content": "ssg-rhcos4-ds.xml",
-                    "contentImage": "registry.redhat.io/compliance/openshift-compliance-rhel8-operator@sha256:98e33bf355eacc520298c82435c4e3004c8a003d77b5196b8198db00314695e8",
+                    "contentImage": "registry.redhat.io/compliance/openshift-compliance-rhel8-operator@sha256:324dd20c8dc523436875abb6592fbed84806bd7ef70c8a8216a74de72a888364",
                     "name": "workers-scan",
                     "nodeSelector": {
                       "node-role.kubernetes.io/worker": ""
@@ -6759,7 +6759,7 @@ properties:
                   },
                   {
                     "content": "ssg-ocp4-ds.xml",
-                    "contentImage": "registry.redhat.io/compliance/openshift-compliance-rhel8-operator@sha256:98e33bf355eacc520298c82435c4e3004c8a003d77b5196b8198db00314695e8",
+                    "contentImage": "registry.redhat.io/compliance/openshift-compliance-rhel8-operator@sha256:324dd20c8dc523436875abb6592fbed84806bd7ef70c8a8216a74de72a888364",
                     "name": "platform-scan",
                     "profile": "xccdf_org.ssgproject.content_profile_moderate",
                     "scanType": "Platform"
@@ -6776,7 +6776,7 @@ properties:
               },
               "spec": {
                 "contentFile": "ssg-ocp4-ds.xml",
-                "contentImage": "registry.redhat.io/compliance/openshift-compliance-rhel8-operator@sha256:98e33bf355eacc520298c82435c4e3004c8a003d77b5196b8198db00314695e8"
+                "contentImage": "registry.redhat.io/compliance/openshift-compliance-rhel8-operator@sha256:324dd20c8dc523436875abb6592fbed84806bd7ef70c8a8216a74de72a888364"
               }
             },
             {
@@ -6882,7 +6882,7 @@ properties:
         features.operators.openshift.io/token-auth-aws: "false"
         features.operators.openshift.io/token-auth-azure: "false"
         features.operators.openshift.io/token-auth-gcp: "false"
-        must-gather-image: registry.redhat.io/compliance/openshift-compliance-must-gather-rhel8@sha256:675995fc4425af8bc54dab1f9c398c0074eec50c52976cb1ba3c2061168a819f
+        must-gather-image: registry.redhat.io/compliance/openshift-compliance-must-gather-rhel8@sha256:d28e6a53ecf24222344c83b0c6a432a9c716bc62ac40ffe09e9f8e7b299f283d
         olm.skipRange: '>=0.1.17 <1.10.2'
         operatorframework.io/cluster-monitoring: "true"
         operatorframework.io/suggested-namespace: openshift-compliance
@@ -6984,14 +6984,14 @@ properties:
         name: Red Hat Inc.
         url: www.redhat.com
 relatedImages:
-  - image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:e00caf9cc79d11a5c710dd685b48377d39f6c5b795e2dd096fbdb60d7ec2d9cc
+  - image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:e56f853a6a27bbff575f61957262d116e3225776e5300cb3a328227894760d51
     name: ""
-  - image: registry.redhat.io/compliance/openshift-compliance-content-rhel8@sha256:74ccd6612c0d50b71c8488d09987ad5fcb63392b8d53c1b90026a7e3108f51a5
+  - image: registry.redhat.io/compliance/openshift-compliance-content-rhel8@sha256:8e37d6fb0ba082f439e97892060445f1afe80de001772b336ddb95f678e57f62
     name: profile
-  - image: registry.redhat.io/compliance/openshift-compliance-must-gather-rhel8@sha256:675995fc4425af8bc54dab1f9c398c0074eec50c52976cb1ba3c2061168a819f
+  - image: registry.redhat.io/compliance/openshift-compliance-must-gather-rhel8@sha256:d28e6a53ecf24222344c83b0c6a432a9c716bc62ac40ffe09e9f8e7b299f283d
     name: must-gather
-  - image: registry.redhat.io/compliance/openshift-compliance-openscap-rhel8@sha256:97e2c5034199be1c96ccacf97648bd84dfc7b21a3dc2074e00a10ece28af54c6
+  - image: registry.redhat.io/compliance/openshift-compliance-openscap-rhel8@sha256:13f478d04b5ceba684cae99aea0b8df80db63c26a0ea84e5d138e45bb0d5fa7d
     name: openscap
-  - image: registry.redhat.io/compliance/openshift-compliance-rhel8-operator@sha256:98e33bf355eacc520298c82435c4e3004c8a003d77b5196b8198db00314695e8
+  - image: registry.redhat.io/compliance/openshift-compliance-rhel8-operator@sha256:324dd20c8dc523436875abb6592fbed84806bd7ef70c8a8216a74de72a888364
     name: operator
 schema: olm.bundle
