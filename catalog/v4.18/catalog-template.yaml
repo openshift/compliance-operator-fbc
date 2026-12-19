@@ -72,6 +72,9 @@ entries:
   - name: compliance-operator.v1.10.2
     replaces: compliance-operator.v1.10.1
     skipRange: '>=1.0.0 <1.10.2'
+  - name: compliance-operator.v1.10.3
+    replaces: compliance-operator.v1.10.2
+    skipRange: '>=1.0.0 <1.10.3'
   name: stable
   package: compliance-operator
   schema: olm.channel
@@ -114,6 +117,8 @@ entries:
 - image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:9ea8337449c37cb2a948043a09f54305be3b9cea9704e144d91ee08a201d70b8
   schema: olm.bundle
 - image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:1e8b257c89e0a03ff5d1a0b372139c57d77ffbe76713e34c42887a3816c10122
+  schema: olm.bundle
+- image: registry.redhat.io/compliance/openshift-compliance-operator-bundle@sha256:0802d6802b010964aa20b485bbe070423d893d25e58d36e5875aa04fdbe0eae6
   schema: olm.bundle
 schema: olm.template.basic
 
